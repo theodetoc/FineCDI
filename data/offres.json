@@ -1,6 +1,6 @@
 {
-  "misAJour": "2026-11-27T16:19:15.412Z",
-  "total": 19,
+  "misAJour": "2026-11-30T18:38:52.943Z",
+  "total": 18,
   "offres": [
     {
       "id": "216VPJR",
@@ -38,51 +38,10 @@
         "association"
       ],
       "alertes": [],
-      "age": 2,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
-      "nouvelle": false
-    },
-    {
-      "id": "215VPQD",
-      "intitule": "Business Developer (H/F)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215VPQD",
-      "entreprise": {
-        "nom": "ACTEAM-IT",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": "Agence France Travail LA GARDE",
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": "250 AV Du Reganas · 83130 Garde · Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/215VPQD",
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/215VPQD"
-      },
-      "exigences": [],
-      "lieu": "83 - LA GARDE",
-      "commune": "83062",
-      "contrat": "CDI",
-      "romeCode": "M1707",
-      "romeLibelle": "Responsable du développement commercial",
-      "dateCreation": "2026-10-29T15:45:51.748Z",
-      "description": "Savez-vous faire le pont ? Celui entre les innovations technologiques qui vous passionnent et les besoins concrets des clients ? L'univers du numérique et des ESN vous attire tout particulièrement ?\n\nL'environnement qui vous correspond\nUne entreprise à taille humaine en plein déploiement, un cadre dynamique qui favorise le développement professionnel, une équipe animée par l'enthousiasme et l'expertise, des défis larges et variés, et des objectifs ambitieux à construire et à atteindre ensemble.\nDans le cadre de notre développement, nous recherchons notre Business Developer, qui sera au cœur de notre agence de La Garde.\n\nCe qui vous attend\nAu sein du pôle Commerce vous jouerez un rôle clé dans le renforcement de notre présence et de nos activités sur le territoire.\n\nDéveloppement commercial et relation client\n- Développer et entretenir des relations durables avec les décideurs clés de Grands Groupes, ETI et PME\n- Accompagner nos clients dans leur transformation digitale en proposant des solutions sur mesure, adaptées à leurs besoins spécifiques\n- Suivre les besoins projets et, en coordination avec les équipes, apporter des réponses pertinentes\n\nStratégie et écosystème\n- Participer à",
-      "score": 60,
-      "touches": [
-        "business developer (titre)",
-        "formation",
-        "ess (titre)",
-        "environnement",
-        "territoire",
-        "innovation"
-      ],
-      "alertes": [],
-      "age": 29,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-10-30",
       "nouvelle": false
     },
     {
@@ -109,7 +68,7 @@
       "romeCode": "M1707",
       "romeLibelle": "Responsable du développement commercial",
       "dateCreation": "2026-11-06T07:15:26.082Z",
-      "description": "Ton rôle sera de développer un portefeuille d'annonceurs en direct, de la prospection jusqu'à la signature, puis de les accompagner dans la durée.\nC'est un poste résolument orienté chasse commerciale, avec de l'autonomie et un cycle de vente complet.\nAu quotidien, tu seras amené(e) à :\n - Identifier et prospecter de nouveaux annonceurs B2B.\n - Échanger avec des dirigeants et responsables marketing pour comprendre leurs enjeux de communication.\n - Construire et présenter des propositions commerciales adaptées à leurs besoins.\n - Négocier et conclure de nouveaux contrats.\n - Assurer le suivi des campagnes et développer la relation client.\n - Fidéliser ton portefeuille et identifier de nouvelles opportunités commerciales.\n - Suivre ton activité et tes performances dans notre CRM.\nL'objectif est simple : développer ton portefeuille, signer de nouveaux clients et contribuer directement à la croissance de Media Start TV.\nProfil recherché:\nTon rôle sera de développer un portefeuille d'annonceurs en direct, de la prospection jusqu'à la signature, puis de les accompagner dans la durée.\nC'est un poste résolument orienté chasse commerciale, avec de l'autonomie et un cycle de vente complet.\nAu",
+      "description": "Ton rôle sera de développer un portefeuille d'annonceurs en direct, de la prospection jusqu'à la signature, puis de les accompagner dans la durée.\n\nC'est un poste résolument orienté chasse commerciale, avec de l'autonomie et un cycle de vente complet.\n\nAu quotidien, tu seras amené(e) à :\n\n- Identifier et prospecter de nouveaux annonceurs B2B.\n- Échanger avec des dirigeants et responsables marketing pour comprendre leurs enjeux de communication.\n- Construire et présenter des propositions commerciales adaptées à leurs besoins.\n- Négocier et conclure de nouveaux contrats.\n- Assurer le suivi des campagnes et développer la relation client.\n- Fidéliser ton portefeuille et identifier de nouvelles opportunités commerciales.\n- Suivre ton activité et tes performances dans notre CRM.\n\nL'objectif est simple : développer ton portefeuille, signer de nouveaux clients et contribuer directement à la croissance de Media Start TV.\n\nProfil recherché:\n\nTon rôle sera de développer un portefeuille d'annonceurs en direct, de la prospection jusqu'à la signature, puis de les accompagner dans la durée.\n\nC'est un poste résolument orienté chasse commerciale, avec de l'autonomie et un cycle de vente complet.\n\nA",
       "score": 51,
       "touches": [
         "business developer (titre)",
@@ -121,7 +80,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 21,
+      "age": 24,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-06",
@@ -159,7 +118,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 2,
+      "age": 5,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -200,49 +159,10 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 20,
+      "age": 23,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-09",
-      "nouvelle": false
-    },
-    {
-      "id": "9039025",
-      "intitule": "Formateur coordinateur sur logiciel de paye H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9039025",
-      "entreprise": {
-        "nom": "ISAGRI",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9039025"
-      },
-      "exigences": [],
-      "lieu": "13 - Marseille 1er Arrondissement",
-      "commune": "13201",
-      "contrat": "CDI",
-      "romeCode": "K2111",
-      "romeLibelle": "Formateur / Formatrice",
-      "dateCreation": "2026-11-21T03:31:27.223Z",
-      "description": "RESPONSABILITÉS : \n\nDirectement rattaché au Responsable Pédagogique, vous accompagnez nos clients dans la prise en main et l'utilisation de nos solutions. Véritable représentant d'ISAGRI, vous contribuez à la satisfaction et à la fidélisation de nos clients grâce à la qualité de vos formations.\n\nÀ ce titre, vous serez amené à :\n1- Contribuer activement à la satisfaction et à la fidélisation de nos clients : \n - Assurer des formations de qualité dans un premier temps sur le logiciel de paye puis de manière plus élargie au fur et à mesure de la montée en compétence : préparation, analyse des besoins du client, paramétrages et formations (en présentiel et à distance),\n - Détecter des projets complémentaires chez vos clients selon leurs besoins et les accompagner dans les démarches.\n - Maîtriser les stratégies de l'entreprise en lien avec la satisfaction et la fidélisation de nos clients.\n\n2- Animer et accompagner notre réseau partenaire (correspondants terrain): \n - Veiller à la qualité des formations délivrées aux clients.\n - Organiser la montée en compétence de notre réseau de correspondant.\n - Animer des réunions de capitalisation et de partage d'expertise métier.\n - Réaliser des é",
-      "score": 42,
-      "touches": [
-        "coordinateur (titre)",
-        "pedagogi",
-        "formation",
-        "ess"
-      ],
-      "alertes": [],
-      "age": 6,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-11-23",
       "nouvelle": false
     },
     {
@@ -279,7 +199,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 20,
+      "age": 23,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-09",
@@ -321,7 +241,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 35,
+      "age": 38,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
@@ -360,7 +280,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 35,
+      "age": 38,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
@@ -399,10 +319,49 @@
       "alertes": [
         "variable non plafonne"
       ],
-      "age": 3,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
+      "nouvelle": false
+    },
+    {
+      "id": "9039025",
+      "intitule": "Formateur coordinateur sur logiciel de paye H/F",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9039025",
+      "entreprise": {
+        "nom": "ISAGRI",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9039025"
+      },
+      "exigences": [],
+      "lieu": "13 - Marseille 1er Arrondissement",
+      "commune": "13201",
+      "contrat": "CDI",
+      "romeCode": "K2111",
+      "romeLibelle": "Formateur / Formatrice",
+      "dateCreation": "2026-11-21T03:31:27.223Z",
+      "description": "RESPONSABILITÉS : \n\nDirectement rattaché au Responsable Pédagogique, vous accompagnez nos clients dans la prise en main et l'utilisation de nos solutions. Véritable représentant d'ISAGRI, vous contribuez à la satisfaction et à la fidélisation de nos clients grâce à la qualité de vos formations.\n\nÀ ce titre, vous serez amené à :\n1- Contribuer activement à la satisfaction et à la fidélisation de nos clients : \n - Assurer des formations de qualité dans un premier temps sur le logiciel de paye puis de manière plus élargie au fur et à mesure de la montée en compétence : préparation, analyse des besoins du client, paramétrages et formations (en présentiel et à distance),\n - Détecter des projets complémentaires chez vos clients selon leurs besoins et les accompagner dans les démarches.\n - Maîtriser les stratégies de l'entreprise en lien avec la satisfaction et la fidélisation de nos clients.\n\n2- Animer et accompagner notre réseau partenaire (correspondants terrain): \n - Veiller à la qualité des formations délivrées aux clients.\n - Organiser la montée en compétence de notre réseau de correspondant.\n - Animer des réunions de capitalisation et de partage d'expertise métier.\n - Réaliser des é",
+      "score": 38,
+      "touches": [
+        "coordinateur (titre)",
+        "pedagogi",
+        "formation",
+        "ess"
+      ],
+      "alertes": [],
+      "age": 9,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-11-23",
       "nouvelle": false
     },
     {
@@ -440,7 +399,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 15,
+      "age": 18,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-13",
@@ -480,7 +439,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 129,
+      "age": 132,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-08-19",
@@ -520,7 +479,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 37,
+      "age": 40,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
@@ -561,7 +520,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 37,
+      "age": 40,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
@@ -606,7 +565,7 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 27,
+      "age": 30,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-02",
@@ -650,7 +609,7 @@
         "10 ans d'experience",
         "portefeuille clients"
       ],
-      "age": 17,
+      "age": 20,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-11",
@@ -689,7 +648,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 78,
+      "age": 81,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-09-11",
@@ -719,7 +678,7 @@
       "romeCode": "M1707",
       "romeLibelle": "Responsable du développement commercial",
       "dateCreation": "2026-10-08T08:06:06.196Z",
-      "description": "En tant que Sales Manager, vous aurez une double responsabilité : piloter la performance de votre équipe et contribuer activement au développement du chiffre d'affaires de Media-Start.\nVous disposerez d'une réelle autonomie pour développer votre périmètre, proposer de nouvelles stratégies et accompagner votre équipe vers des résultats ambitieux.\nDévelopper votre business\n - Définir et déployer une stratégie commerciale ambitieuse pour accélérer le chiffre d'affaires de votre équipe.\n - Identifier de nouvelles opportunités de développement et optimiser les leviers d'acquisition.\n - Piloter les objectifs commerciaux, analyser les performances et mettre en place des actions concrètes pour améliorer les résultats.\n - Participer activement aux réflexions stratégiques autour du développement de l'activité.\nManager et faire grandir votre équipe\n - Participer au recrutement et à la construction d'une équipe de Business Developers performante.\n - Accompagner vos commerciaux au quotidien : coaching, montée en compétences, négociation et closing.\n - Instaurer une véritable culture de la performance, de l'engagement et du dépassement de soi.\n - Fédérer votre équipe autour d'objectifs communs e",
+      "description": "En tant que Sales Manager, vous aurez une double responsabilité : piloter la performance de votre équipe et contribuer activement au développement du chiffre d'affaires de Media-Start.\n\nVous disposerez d'une réelle autonomie pour développer votre périmètre, proposer de nouvelles stratégies et accompagner votre équipe vers des résultats ambitieux.\n\nDévelopper votre business\n\n- Définir et déployer une stratégie commerciale ambitieuse pour accélérer le chiffre d'affaires de votre équipe.\n- Identifier de nouvelles opportunités de développement et optimiser les leviers d'acquisition.\n- Piloter les objectifs commerciaux, analyser les performances et mettre en place des actions concrètes pour améliorer les résultats.\n- Participer activement aux réflexions stratégiques autour du développement de l'activité.\n\nManager et faire grandir votre équipe\n\n- Participer au recrutement et à la construction d'une équipe de Business Developers performante.\n- Accompagner vos commerciaux au quotidien : coaching, montée en compétences, négociation et closing.\n- Instaurer une véritable culture de la performance, de l'engagement et du dépassement de soi.\n- Fédérer votre équipe autour d'objectifs communs et a",
       "score": 29,
       "touches": [
         "business developer",
@@ -728,7 +687,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 50,
+      "age": 53,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-09",
@@ -769,7 +728,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 20,
+      "age": 23,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-09",
