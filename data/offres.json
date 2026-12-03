@@ -1,7 +1,48 @@
 {
-  "misAJour": "2026-11-30T18:38:52.943Z",
-  "total": 18,
+  "misAJour": "2026-12-03T06:31:15.616Z",
+  "total": 22,
   "offres": [
+    {
+      "id": "215VPQD",
+      "intitule": "Business Developer (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215VPQD",
+      "entreprise": {
+        "nom": "ACTEAM-IT",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": "Agence France Travail LA GARDE",
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": "250 AV Du Reganas · 83130 Garde · Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/215VPQD",
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/215VPQD"
+      },
+      "exigences": [],
+      "lieu": "83 - LA GARDE",
+      "commune": "83062",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-10-29T15:45:51.748Z",
+      "description": "Savez-vous faire le pont ? Celui entre les innovations technologiques qui vous passionnent et les besoins concrets des clients ? L'univers du numérique et des ESN vous attire tout particulièrement ?\n\nL'environnement qui vous correspond\nUne entreprise à taille humaine en plein déploiement, un cadre dynamique qui favorise le développement professionnel, une équipe animée par l'enthousiasme et l'expertise, des défis larges et variés, et des objectifs ambitieux à construire et à atteindre ensemble.\nDans le cadre de notre développement, nous recherchons notre Business Developer, qui sera au cœur de notre agence de La Garde.\n\nCe qui vous attend\nAu sein du pôle Commerce vous jouerez un rôle clé dans le renforcement de notre présence et de nos activités sur le territoire.\n\nDéveloppement commercial et relation client\n- Développer et entretenir des relations durables avec les décideurs clés de Grands Groupes, ETI et PME\n- Accompagner nos clients dans leur transformation digitale en proposant des solutions sur mesure, adaptées à leurs besoins spécifiques\n- Suivre les besoins projets et, en coordination avec les équipes, apporter des réponses pertinentes\n\nStratégie et écosystème\n- Participer à",
+      "score": 60,
+      "touches": [
+        "business developer (titre)",
+        "formation",
+        "ess (titre)",
+        "environnement",
+        "territoire",
+        "innovation"
+      ],
+      "alertes": [],
+      "age": 34,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-03",
+      "nouvelle": true
+    },
     {
       "id": "216VPJR",
       "intitule": "Chargé de missions partenariats (H/F)",
@@ -29,7 +70,7 @@
       "romeLibelle": "Chargé / Chargée de développement économique et local",
       "dateCreation": "2026-11-24T17:25:24.301Z",
       "description": "Transitions Pro PACA (ex Fongecif PACA) est une association Loi 1901 qui bénéficie d'un agrément du Ministère du Travail notamment pour gérer avec performance le dispositif « Projet de Transition Professionnelle (PTP) », issu de la loi du 5 Septembre 2018 pour la liberté de choisir son avenir professionnel.\nSous certaines conditions, les salariés bénéficient d'un droit à congé pour changer de métier, et peuvent obtenir la prise en charge par Transitions Pro du coût de leur formation et du maintien de leur rémunération.\n\nMobilisée pour accompagner les salariés dans la réussite de leur projet de reconversion, Transitions Pro PACA recherche un/une chargé(e) de missions partenariats.\n\nPrincipales missions :\n- Prospecter, échanger et aller à la rencontre notamment de nouveaux partenaires pour concourir à développer la demande (PTP, PUR, etc.) en lien avec nos priorités, et contribuer à faire rayonner la structure ;\n- Négocier la mise en place de conventions, notamment financières, et assurer leur opérationnalisation, pilotage et suivi ;\n- Maîtriser l'animation de réunions, d'ateliers, de webinaires, la prise de parole en public, mais aussi l'animation d'un réseau de partenaires, et la c",
-      "score": 61,
+      "score": 57,
       "touches": [
         "charge de mission (titre)",
         "chargee de mission",
@@ -38,11 +79,50 @@
         "association"
       ],
       "alertes": [],
-      "age": 6,
+      "age": 8,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
       "nouvelle": false
+    },
+    {
+      "id": "217CCDX",
+      "intitule": "Business Developer (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CCDX",
+      "entreprise": {
+        "nom": "MANPOWER FRANCE",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": "MANPOWER FRANCE - Mme aurore marson",
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": "https://www.manpower.fr/offers/details/1101524294?partenaire=FRANCE_TRAVAIL",
+        "urlPostulation": "https://www.manpower.fr/offers/details/1101524294?partenaire=FRANCE_TRAVAIL"
+      },
+      "exigences": [],
+      "lieu": "13 - Marseille 2e Arrondissement",
+      "commune": "13202",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-01T13:20:00.246Z",
+      "description": "Manpower MARSEILLE TERTIAIRE EUROMED recherche pour son client, un acteur du secteur des transports, un Business Developer Agence maritime (H/F). \nSous la responsailité du Directeur, vous étabilissez les contacts avec les clients existants et potentiels pour le développement du portefeuille et des volumes de notre client. \nDans ce cadre vos missions sont les suivantes: \n-Saisir des demandes de cotation et mise à jour dans le système. \n-Répondre à toute demande de cotation client sur les informations générales des services. \n-Rester en contact avec les autres services de l'agence : les services Bookings, Documentation Export et Documentation Import. \n-Faire remonter toutes informations utiles obtenues des clients ou toutes difficultés rencontrées à son manager direct. \n- Suivre l'évolution des activités des clients, fidéliser les clients sur le long terme en obtenant des réservations de fret régulières. \n- Suivre et atteindre les objectifs de l'entreprise, maintenir et/ou améliorer la rentabilité des clients.\nVous justifiez d'une expérience similaire d'au moins 3 ans au sein d'une compagnie maritime avec une expérience dans les régions Asie obligatoire et Etats Unis éventuellement. ",
+      "score": 54,
+      "touches": [
+        "business developer (titre)",
+        "formation",
+        "ess (titre)",
+        "rse"
+      ],
+      "alertes": [],
+      "age": 1,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-03",
+      "nouvelle": true
     },
     {
       "id": "8591352",
@@ -80,11 +160,49 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 24,
+      "age": 26,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-06",
       "nouvelle": false
+    },
+    {
+      "id": "217CDJZ",
+      "intitule": "Business developer (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CDJZ",
+      "entreprise": {
+        "nom": "MANPOWER FRANCE",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": "MANPOWER FRANCE - Mme Catherine BOUCHU",
+        "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217CDJZ",
+        "telephone": null,
+        "coordonnees": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217CDJZ",
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/217CDJZ"
+      },
+      "exigences": [],
+      "lieu": "13 - MARSEILLE",
+      "commune": "13202",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-01T14:08:24.555Z",
+      "description": "Notre cabinet EXPERTS recherche pour son client, un acteur du secteur des transports martimes, un Business Developer Agence maritime (H/F).\nSous la responsailité du Directeur, vous étabilissez les contacts avec les clients existants et potentiels pour le développement du portefeuille et des volumes de notre client.\n\n \n\n Dans ce cadre vos missions sont les suivantes:\n\n-Saisir des demandes de cotation et mise à jour dans le système. \n-Répondre à toute demande de cotation client sur les informations générales des services.\n-Rester en contact avec les autres services de l'agence : les services Bookings, Documentation Export et Documentation Import.  \n-Faire remonter toutes informations utiles obtenues des clients ou toutes difficultés rencontrées à son manager direct. \n- Suivre l'évolution des activités des clients, fidéliser les clients sur le long terme en obtenant des réservations de fret régulières.\n- Suivre et atteindre les objectifs de l'entreprise, maintenir et/ou améliorer la rentabilité des clients.\n\nVotre profil\n \nVous justifiez d'une expérience similaire d'au moins 3 ans au sein d'une compagnie maritime avec une expérience dans les régions Asie obligatoire  et Etats Unis  év",
+      "score": 48,
+      "touches": [
+        "business developer (titre)",
+        "formation",
+        "ess (titre)"
+      ],
+      "alertes": [],
+      "age": 1,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-03",
+      "nouvelle": true
     },
     {
       "id": "9176740",
@@ -118,7 +236,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 5,
+      "age": 7,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -159,7 +277,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 23,
+      "age": 26,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-09",
@@ -199,52 +317,10 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 23,
+      "age": 25,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-09",
-      "nouvelle": false
-    },
-    {
-      "id": "215PFPY",
-      "intitule": "Chef de projet Act terrestre H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215PFPY",
-      "entreprise": {
-        "nom": "CNIM SYSTEMES INDUSTRIELS",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": "CNIM SYSTEMES INDUSTRIELS - X ELISE PAYOT",
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": "https://www.lindustrie-recrute.fr/candidat/offre/820994?utm_source=NQ==",
-        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/820994?utm_source=NQ=="
-      },
-      "exigences": [
-        "Bac+5 exigé",
-        "courant anglais courant"
-      ],
-      "lieu": "83 - Seyne-sur-Mer",
-      "commune": "83126",
-      "contrat": "CDI",
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-10-23T01:03:06.106Z",
-      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nVous souhaitez piloter un projet d'envergure internationale, stratégique pour l'entreprise et à fort impact opérationnel ? Rejoignez une équipe engagée sur le programme des Ponts Flottants Motorisés destinés à l'armée polonaise.\n\n\nSuite à une évolution interne, nous recherchons notre nouveau Chef de Projet pour prendre les commandes de ce programme majeur.\n\n\n \n\n\nVos défis\n\n\nÀ la tête d'un projet à plusieurs millions d'euros, vous serez responsable du pilotage global de l'affaire, de la maîtrise des enjeux techniques, contractuels, financiers et relationnels.\n\n\nAccompagné(e) d'un Chef de projet adjoint, vous devrez être capable de passer d'une vision opérationnelle, au plus près du terrain et de la résolution des problématiques techniques, à une vision stratégique afin d'anticiper les prochaines étapes du programme.\n\n\nVous évoluerez au cœur d'un environnement international en coordonnant de nombreux interlocuteurs : bureaux d'études, ateliers de production, essais, ordonnancement, contrôle export, sous-traitants, autorités étatiques et militaires, en France comme en Pologne.\n\n\nVotre expertise en contract ma",
-      "score": 40,
-      "touches": [
-        "chef de projet (titre)",
-        "formation",
-        "ess",
-        "environnement"
-      ],
-      "alertes": [],
-      "age": 38,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-10-23",
       "nouvelle": false
     },
     {
@@ -280,18 +356,18 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 38,
+      "age": 41,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
       "nouvelle": false
     },
     {
-      "id": "9116590",
-      "intitule": "Business Developer H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9116590",
+      "id": "9373184",
+      "intitule": "BUSINESS DEVELOPPER - Logiciel - Full Remote Paris / Lyon / Aix / Marseille (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9373184",
       "entreprise": {
-        "nom": "ISIS SANTE",
+        "nom": "Achat Solutions",
         "url": null,
         "trancheEffectif": null,
         "siret": null
@@ -301,29 +377,31 @@
         "courriel": null,
         "telephone": null,
         "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9116590"
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9373184"
       },
       "exigences": [],
-      "lieu": "13 - Aubagne",
-      "commune": "13005",
+      "lieu": "83 - Six-Fours-les-Plages",
+      "commune": "83129",
       "contrat": "CDI",
       "romeCode": "M1707",
       "romeLibelle": "Responsable du développement commercial",
-      "dateCreation": "2026-11-24T07:19:35.958Z",
-      "description": "Vous êtes motivé par la vente, aimez les défis et souhaitez faire partie d'une équipe dynamique, ce poste est fait pour vous !\nVotre mission (si vous l'acceptez )\n-     Vendre par téléphone\n-     Fidéliser les clients avec un suivi précis des appels : prise de rendez-vous\n-     Analyser rapidement le profil client pour un conseil-vente optimal\n-     Qualification de la base clients\n-     Prospecter pour développer des régions\nVotre profil idéal :\n-     Aisance téléphonique naturelle et goût du défi\n-     Motivé(e) par une rémunération variable non plafonnée\n-     Organisé(e), curieux(se) et déterminé(e)\n-     Capacité d'écoute et force de proposition\nCe que nous vous proposons :\n-     Rémunération motivante fixe + commissions + primes\n-     Des challenges commerciaux réguliers\n-     Des outils\n-     Carte repas (Swile) jusqu'à 25€ par jour\n-     Mutuelle individuelle\n-     Horaires fixes en journée du Lundi au vendredi\n-     Repos le week-end\n-     Poste en présentiel à Aubagne\nEnvie de tenter l'aventure avec nous ?\n Postulez dès maintenant et intégrez une équipe où vos talents sont reconnus et appréciés !\nNotre société est engagée dans la promotion de la diversité et de l'inclusio",
+      "dateCreation": "2026-12-01T14:37:26.906Z",
+      "description": "VOTRE RÔLE\n\nRattaché(e) à la Direction Générale, vous êtes responsable du développement commercial de SPOCK GESTION auprès des entreprises du paysage, des espaces verts et des travaux publics.\n\nVotre priorité est la conquête de nouveaux clients. Véritable commercial(e) de terrain, vous identifiez de nouvelles opportunités, construisez votre réseau et pilotez l'intégralité du cycle de vente, de la prospection jusqu'à la signature.\n\nVous disposez d'une réelle autonomie dans l'organisation de votre activité commerciale et contribuez directement à la croissance du chiffre d'affaires de l'entreprise.\n\nVos principales missions seront :\n\nDéveloppement commercial et conquête de nouveaux comptes (90 %)\n\nIdentifier et qualifier de nouvelles cibles sur le marché des entreprises du paysage, des espaces verts et des travaux publics.\n\nConstruire et mettre en oeuvre une stratégie de prospection structurée afin de générer de nouvelles opportunités commerciales.\n\nDévelopper votre réseau et multiplier les prises de contact par téléphone, en visioconférence et sur le terrain.\n\nOrganiser et réaliser régulièrement des rendez-vous physiques auprès de vos prospects afin de comprendre leurs enjeux opérati",
       "score": 39,
       "touches": [
-        "business developer (titre)",
-        "ess (titre)"
+        "business developer",
+        "ess (titre)",
+        "rse (titre)",
+        "territoire"
       ],
       "alertes": [
-        "variable non plafonne"
+        "portefeuille clients"
       ],
-      "age": 6,
+      "age": 1,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-11-25",
-      "nouvelle": false
+      "vueLe": "2026-12-03",
+      "nouvelle": true
     },
     {
       "id": "9039025",
@@ -358,7 +436,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 9,
+      "age": 12,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-23",
@@ -399,7 +477,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 18,
+      "age": 20,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-13",
@@ -439,7 +517,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 132,
+      "age": 135,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-08-19",
@@ -479,11 +557,89 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 40,
+      "age": 42,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
       "nouvelle": false
+    },
+    {
+      "id": "9116590",
+      "intitule": "Business Developer H/F",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9116590",
+      "entreprise": {
+        "nom": "ISIS SANTE",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9116590"
+      },
+      "exigences": [],
+      "lieu": "13 - Aubagne",
+      "commune": "13005",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-11-24T07:19:35.958Z",
+      "description": "Vous êtes motivé par la vente, aimez les défis et souhaitez faire partie d'une équipe dynamique, ce poste est fait pour vous !\nVotre mission (si vous l'acceptez )\n-     Vendre par téléphone\n-     Fidéliser les clients avec un suivi précis des appels : prise de rendez-vous\n-     Analyser rapidement le profil client pour un conseil-vente optimal\n-     Qualification de la base clients\n-     Prospecter pour développer des régions\nVotre profil idéal :\n-     Aisance téléphonique naturelle et goût du défi\n-     Motivé(e) par une rémunération variable non plafonnée\n-     Organisé(e), curieux(se) et déterminé(e)\n-     Capacité d'écoute et force de proposition\nCe que nous vous proposons :\n-     Rémunération motivante fixe + commissions + primes\n-     Des challenges commerciaux réguliers\n-     Des outils\n-     Carte repas (Swile) jusqu'à 25€ par jour\n-     Mutuelle individuelle\n-     Horaires fixes en journée du Lundi au vendredi\n-     Repos le week-end\n-     Poste en présentiel à Aubagne\nEnvie de tenter l'aventure avec nous ?\n Postulez dès maintenant et intégrez une équipe où vos talents sont reconnus et appréciés !\nNotre société est engagée dans la promotion de la diversité et de l'inclusio",
+      "score": 35,
+      "touches": [
+        "business developer (titre)",
+        "ess (titre)"
+      ],
+      "alertes": [
+        "variable non plafonne"
+      ],
+      "age": 8,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-11-25",
+      "nouvelle": false
+    },
+    {
+      "id": "217FBFH",
+      "intitule": "Responsable Développement Commercial - Industries (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FBFH",
+      "entreprise": {
+        "nom": "CAP INGELEC",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": "https://taleez.com/apply/responsable-developpement-commercial-industries-f-h-aix-en-provence-cap-ingelec-cdi/applying",
+        "urlPostulation": "https://taleez.com/apply/responsable-developpement-commercial-industries-f-h-aix-en-provence-cap-ingelec-cdi/applying"
+      },
+      "exigences": [],
+      "lieu": "13 - Aix-en-Provence",
+      "commune": "13001",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-02T23:43:23.178Z",
+      "description": "Rattaché(e) à la Direction d'Activité Stratégique Industries, vous venez renforcer le développement commercial et la fidélisation de nos clients. Vos missions principales seront :\n\n * Animer et développer vos réseaux de contacts,\n * Fidéliser nos clients en restant à l'écoute de leurs besoins,\n * Environner nos offres pour bâtir la bonne stratégie commerciale à forte valeur ajoutée pour nos clients,\n * Mener les négociations avec nos clients en identifiant tous les enjeux du projet en vue de la signature du contrat,\n * Accompagner le client sur l'ensemble de la réalisation du projet,\n * Travailler en étroite collaboration avec les départements Ingénierie et Opérations de CAP INGELEC pour s'assurer de la satisfaction du client.\n\n\nCe poste s'adresse à un(e) candidat(e) de formation supérieure de type Ingénieur ayant une première expérience professionnelle idéalement dans la commercialisation de projets immobiliers ou de la vente de clé en main. \nAisance relationnelle, pugnacité et organisation seront des atouts.\nVotre maitrise de l'anglais vous permettra d'évoluer dans des environnements internationaux.\n\nEnvie de relever des défis techniques d'envergure ? Postulez dès maintenant !\n\nC",
+      "score": 34,
+      "touches": [
+        "business developer",
+        "formation",
+        "ess",
+        "environnement"
+      ],
+      "alertes": [],
+      "age": 0,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-03",
+      "nouvelle": true
     },
     {
       "id": "215MMYB",
@@ -520,7 +676,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 40,
+      "age": 42,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
@@ -565,7 +721,7 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 30,
+      "age": 33,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-02",
@@ -609,7 +765,7 @@
         "10 ans d'experience",
         "portefeuille clients"
       ],
-      "age": 20,
+      "age": 23,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-11",
@@ -648,7 +804,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 81,
+      "age": 84,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-09-11",
@@ -687,7 +843,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 53,
+      "age": 55,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-09",
@@ -728,7 +884,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 23,
+      "age": 25,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-09",
