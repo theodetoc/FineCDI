@@ -1,48 +1,7 @@
 {
-  "misAJour": "2026-12-07T18:43:53.480Z",
-  "total": 19,
+  "misAJour": "2026-12-09T20:09:28.828Z",
+  "total": 18,
   "offres": [
-    {
-      "id": "215VPQD",
-      "intitule": "Business Developer (H/F)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215VPQD",
-      "entreprise": {
-        "nom": "ACTEAM-IT",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": "Agence France Travail LA GARDE",
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": "250 AV Du Reganas · 83130 Garde · Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/215VPQD",
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/215VPQD"
-      },
-      "exigences": [],
-      "lieu": "83 - LA GARDE",
-      "commune": "83062",
-      "contrat": "CDI",
-      "romeCode": "M1707",
-      "romeLibelle": "Responsable du développement commercial",
-      "dateCreation": "2026-10-29T15:45:51.748Z",
-      "description": "Savez-vous faire le pont ? Celui entre les innovations technologiques qui vous passionnent et les besoins concrets des clients ? L'univers du numérique et des ESN vous attire tout particulièrement ?\n\nL'environnement qui vous correspond\nUne entreprise à taille humaine en plein déploiement, un cadre dynamique qui favorise le développement professionnel, une équipe animée par l'enthousiasme et l'expertise, des défis larges et variés, et des objectifs ambitieux à construire et à atteindre ensemble.\nDans le cadre de notre développement, nous recherchons notre Business Developer, qui sera au cœur de notre agence de La Garde.\n\nCe qui vous attend\nAu sein du pôle Commerce vous jouerez un rôle clé dans le renforcement de notre présence et de nos activités sur le territoire.\n\nDéveloppement commercial et relation client\n- Développer et entretenir des relations durables avec les décideurs clés de Grands Groupes, ETI et PME\n- Accompagner nos clients dans leur transformation digitale en proposant des solutions sur mesure, adaptées à leurs besoins spécifiques\n- Suivre les besoins projets et, en coordination avec les équipes, apporter des réponses pertinentes\n\nStratégie et écosystème\n- Participer à",
-      "score": 60,
-      "touches": [
-        "business developer (titre)",
-        "formation",
-        "ess (titre)",
-        "environnement",
-        "territoire",
-        "innovation"
-      ],
-      "alertes": [],
-      "age": 39,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-12-03",
-      "nouvelle": false
-    },
     {
       "id": "216VPJR",
       "intitule": "Chargé de missions partenariats (H/F)",
@@ -79,7 +38,7 @@
         "association"
       ],
       "alertes": [],
-      "age": 13,
+      "age": 15,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -110,7 +69,7 @@
       "romeLibelle": "Responsable du développement commercial",
       "dateCreation": "2026-12-01T13:20:00.246Z",
       "description": "Manpower MARSEILLE TERTIAIRE EUROMED recherche pour son client, un acteur du secteur des transports, un Business Developer Agence maritime (H/F). \nSous la responsailité du Directeur, vous étabilissez les contacts avec les clients existants et potentiels pour le développement du portefeuille et des volumes de notre client. \nDans ce cadre vos missions sont les suivantes: \n-Saisir des demandes de cotation et mise à jour dans le système. \n-Répondre à toute demande de cotation client sur les informations générales des services. \n-Rester en contact avec les autres services de l'agence : les services Bookings, Documentation Export et Documentation Import. \n-Faire remonter toutes informations utiles obtenues des clients ou toutes difficultés rencontrées à son manager direct. \n- Suivre l'évolution des activités des clients, fidéliser les clients sur le long terme en obtenant des réservations de fret régulières. \n- Suivre et atteindre les objectifs de l'entreprise, maintenir et/ou améliorer la rentabilité des clients.\nVous justifiez d'une expérience similaire d'au moins 3 ans au sein d'une compagnie maritime avec une expérience dans les régions Asie obligatoire et Etats Unis éventuellement. ",
-      "score": 54,
+      "score": 50,
       "touches": [
         "business developer (titre)",
         "formation",
@@ -118,11 +77,52 @@
         "rse"
       ],
       "alertes": [],
-      "age": 6,
+      "age": 8,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
       "nouvelle": false
+    },
+    {
+      "id": "9569448",
+      "intitule": "Chef de projets travaux neufs H/F",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9569448",
+      "entreprise": {
+        "nom": "ORTEC INDUSTRIE",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9569448"
+      },
+      "exigences": [
+        "Bac+5 exigé"
+      ],
+      "lieu": "13 - Aix-en-Provence",
+      "commune": "13001",
+      "contrat": "CDI",
+      "romeCode": "M1402",
+      "romeLibelle": "Responsable en organisation en entreprise",
+      "dateCreation": "2026-12-08T03:31:46.660Z",
+      "description": "RESPONSABILITÉS : \n\nParticipez à la transformation industrielle au service de l'économie circulaire Dans le cadre de notre développement, nous recherchons un Chef de Projet Travaux Neufs H/F pour piloter des projets d'investissement stratégiques sur nos installations de traitement et de valorisation des déchets.\nBasé au siège du Groupe ORTEC (Aix-Les-Milles, 13), véritable chef d'orchestre, vous assurez la coordination stratégique de l'ensemble des acteurs du projet. Vous êtes garant de la sécurité, la qualité des réalisations, le respect des délais et la maîtrise des budgets\nVous prenez en charge la gestion complète de projets de travaux neufs, depuis l'identification du besoin jusqu'à la réception des ouvrages et la mise en service des équipements. Vous êtes rattaché au directeur de Projet Travaux.\nVos missions ?  - Identifier et analyser les besoins techniques avec les équipes d'exploitation, de maintenance, de production et les directions de sites.\n - Définir les solutions techniques les plus adaptées et rédiger les cahiers des charges.\n - Piloter les consultations fournisseurs et sélectionner les entreprises partenaires.\n - Concevoir l'intégration de nouveaux équipements indus",
+      "score": 47,
+      "touches": [
+        "chef de projet (titre)",
+        "formation",
+        "ess",
+        "environnement"
+      ],
+      "alertes": [],
+      "age": 1,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-09",
+      "nouvelle": true
     },
     {
       "id": "217CDJZ",
@@ -149,14 +149,14 @@
       "romeLibelle": "Responsable du développement commercial",
       "dateCreation": "2026-12-01T14:08:24.555Z",
       "description": "Notre cabinet EXPERTS recherche pour son client, un acteur du secteur des transports martimes, un Business Developer Agence maritime (H/F).\nSous la responsailité du Directeur, vous étabilissez les contacts avec les clients existants et potentiels pour le développement du portefeuille et des volumes de notre client.\n\n \n\n Dans ce cadre vos missions sont les suivantes:\n\n-Saisir des demandes de cotation et mise à jour dans le système. \n-Répondre à toute demande de cotation client sur les informations générales des services.\n-Rester en contact avec les autres services de l'agence : les services Bookings, Documentation Export et Documentation Import.  \n-Faire remonter toutes informations utiles obtenues des clients ou toutes difficultés rencontrées à son manager direct. \n- Suivre l'évolution des activités des clients, fidéliser les clients sur le long terme en obtenant des réservations de fret régulières.\n- Suivre et atteindre les objectifs de l'entreprise, maintenir et/ou améliorer la rentabilité des clients.\n\nVotre profil\n \nVous justifiez d'une expérience similaire d'au moins 3 ans au sein d'une compagnie maritime avec une expérience dans les régions Asie obligatoire  et Etats Unis  év",
-      "score": 48,
+      "score": 44,
       "touches": [
         "business developer (titre)",
         "formation",
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 6,
+      "age": 8,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -194,11 +194,51 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 12,
+      "age": 14,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
       "nouvelle": false
+    },
+    {
+      "id": "217LTXK",
+      "intitule": "Responsable du Pole Ingénierie (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217LTXK",
+      "entreprise": {
+        "nom": "PROJEX",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": "https://taleez.com/apply/responsable-du-pole-ingenierie-h-f-aix-en-provence-groupe-projex-cdi/applying",
+        "urlPostulation": "https://taleez.com/apply/responsable-du-pole-ingenierie-h-f-aix-en-provence-groupe-projex-cdi/applying"
+      },
+      "exigences": [],
+      "lieu": "13 - Aix-en-Provence",
+      "commune": "13001",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-09T16:17:01.260Z",
+      "description": "En tant que Responsable du Pôle Ingénierie, vous supervisez et coordonnez l'ensemble des activités techniques de l'équipe. Vous jouez un rôle clé dans le développement de projets innovants et l'optimisation des processus d'ingénierie.\n\nVous pilotez les équipes d'ingénierie de PROJEX et mobilisez les différents pôles d'expertise de Groupe Projex pour concevoir et réaliser des projets en collaboration avec nos partenaires (architectes, bureaux d'études, entreprises de construction.).\n\nVous garantissez le respect des coûts, des délais et de la qualité, tout en veillant à la satisfaction des maîtres d'ouvrage publics et privés.\n\nVos missions :\n\n- Assurer le suivi et la gestion des opérations, du concours à la réception des travaux ;\n- Coordonner les relations avec les maîtres d'ouvrage, architectes, partenaires et entreprises ;\n- Piloter et coordonner les ingénieurs spécialistes à toutes les phases des projets ;\n- Assurer la synthèse et la coordination des estimations du coût des travaux ;\n- Coordonner la rédaction des pièces écrites aux différentes phases de conception ;\n- Établir les plannings d'opération ;\n- Piloter les consultations, l'analyse des offres et la mise au point des mar",
+      "score": 41,
+      "touches": [
+        "business developer",
+        "formation",
+        "societal",
+        "ess",
+        "rse"
+      ],
+      "alertes": [],
+      "age": 0,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-09",
+      "nouvelle": true
     },
     {
       "id": "215PGDP",
@@ -233,51 +273,10 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 45,
+      "age": 47,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
-      "nouvelle": false
-    },
-    {
-      "id": "9373184",
-      "intitule": "BUSINESS DEVELOPPER - Logiciel - Full Remote Paris / Lyon / Aix / Marseille (H/F)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9373184",
-      "entreprise": {
-        "nom": "Achat Solutions",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9373184"
-      },
-      "exigences": [],
-      "lieu": "83 - Six-Fours-les-Plages",
-      "commune": "83129",
-      "contrat": "CDI",
-      "romeCode": "M1707",
-      "romeLibelle": "Responsable du développement commercial",
-      "dateCreation": "2026-12-01T14:37:26.906Z",
-      "description": "VOTRE RÔLE\n\nRattaché(e) à la Direction Générale, vous êtes responsable du développement commercial de SPOCK GESTION auprès des entreprises du paysage, des espaces verts et des travaux publics.\n\nVotre priorité est la conquête de nouveaux clients. Véritable commercial(e) de terrain, vous identifiez de nouvelles opportunités, construisez votre réseau et pilotez l'intégralité du cycle de vente, de la prospection jusqu'à la signature.\n\nVous disposez d'une réelle autonomie dans l'organisation de votre activité commerciale et contribuez directement à la croissance du chiffre d'affaires de l'entreprise.\n\nVos principales missions seront :\n\nDéveloppement commercial et conquête de nouveaux comptes (90 %)\n\nIdentifier et qualifier de nouvelles cibles sur le marché des entreprises du paysage, des espaces verts et des travaux publics.\n\nConstruire et mettre en oeuvre une stratégie de prospection structurée afin de générer de nouvelles opportunités commerciales.\n\nDévelopper votre réseau et multiplier les prises de contact par téléphone, en visioconférence et sur le terrain.\n\nOrganiser et réaliser régulièrement des rendez-vous physiques auprès de vos prospects afin de comprendre leurs enjeux opérati",
-      "score": 39,
-      "touches": [
-        "business developer",
-        "ess (titre)",
-        "rse (titre)",
-        "territoire"
-      ],
-      "alertes": [
-        "portefeuille clients"
-      ],
-      "age": 6,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-12-03",
       "nouvelle": false
     },
     {
@@ -313,7 +312,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 4,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
@@ -352,51 +351,10 @@
         "ess"
       ],
       "alertes": [],
-      "age": 16,
+      "age": 18,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-23",
-      "nouvelle": false
-    },
-    {
-      "id": "8763117",
-      "intitule": "Coordinateur Projets Installations Générales (H/F)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8763117",
-      "entreprise": {
-        "nom": "ALPHA",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/8763117"
-      },
-      "exigences": [
-        "Bac+5 exigé"
-      ],
-      "lieu": "13 - Marseille 1er Arrondissement",
-      "commune": "13201",
-      "contrat": "CDI",
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-11-12T11:21:54.062Z",
-      "description": "Convaincu qu'un autre modèle de production est possible, Alpha (ex Alpha Maintenance) oeuvre pour un avenir décarboné, sécurisé et respectueux, porteur d'opportunités pour les générations futures.\nDepuis près de 40 ans, nous prenons soin des installations industrielles essentielles à la Société en offrant à nos clients, acteurs majeurs des secteurs Energie, Santé, Chimie et Agroalimentaire, une expertise globale et innovante tout au long du cycle de vie de leurs sites.\n\nIngénierie de maintenance, d'inspection, contrôles non destructifs, ingénierie d'exploitation : nos solutions s'articulent pour répondre à tous les défis du monde de l'industrie.\n\nFiers des racines familiales de notre groupe Ponticelli Frères, nous cultivons un esprit convivial où l'humain est au cœur de notre projet. Inclusion, sécurité des personnes, développement des talents et cohésion sont les piliers qui nous permettent de réussir ensemble.\n\nLe poste : \n\nDans le cadre de notre développement, nous recherchons un superviseur installations générales (IG) H/F, rattaché à notre centre SUD.\n\nPoste et missions :\nDétaché au sein des services arrêt ou maintenance de nos clients, d'importants sites industriels, vous aur",
-      "score": 38,
-      "touches": [
-        "coordinateur (titre)",
-        "pedagogi",
-        "formation",
-        "ess"
-      ],
-      "alertes": [],
-      "age": 25,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-11-13",
       "nouvelle": false
     },
     {
@@ -433,50 +391,89 @@
         "rse"
       ],
       "alertes": [],
-      "age": 139,
+      "age": 141,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-08-19",
       "nouvelle": false
     },
     {
-      "id": "215MPBS",
-      "intitule": "Chef de projet H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215MPBS",
+      "id": "9569147",
+      "intitule": "Chef de Projet Industriel TCE (Pétrochimie / Chimie / Raffinage) (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9569147",
       "entreprise": {
-        "nom": "SEBIM",
+        "nom": "Astridsen AZUR",
         "url": null,
         "trancheEffectif": null,
         "siret": null
       },
       "contact": {
-        "nom": "SEBIM - X Jessica VIVIER",
+        "nom": null,
         "courriel": null,
         "telephone": null,
-        "coordonnees": "https://www.lindustrie-recrute.fr/candidat/offre/835905?utm_source=NQ==",
-        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/835905?utm_source=NQ=="
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9569147"
       },
-      "exigences": [
-        "Bac+5 exigé"
-      ],
-      "lieu": "13 - Saint-Victoret",
-      "commune": "13102",
+      "exigences": [],
+      "lieu": "13 - Berre-l'Étang",
+      "commune": "13014",
       "contrat": "CDI",
       "romeCode": "M1402",
       "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-10-21T14:24:04.785Z",
-      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nRattaché(e) au Responsable département Projet, il/elle est l'interlocuteur privilégié du client dans l'entreprise, il/elle s'assure de l'atteinte des objectifs Coût/Qualité/Délai/Sécurité des projets dont il/elle se charge, de la prise de commande à la fin de la période de garantie.\n\n\nPlus précisément, ses missions sont :\n\n\n-         Analyser et formaliser le scope,\n\n\n-         Organiser et animer des réunions de lancement (internes et externes),\n\n\n-         Lancer la commande et diffuser le FSA,\n\n\n-         Vérifier l'acceptabilité de la commande,\n\n\n-         Etablir le planning macro des activités et les jalons du projet (inclues livrables documentaires),\n\n\n-         Planifier l'échéancier de facturation et de paiement,\n\n\n-         Optimiser les couts et établir le budget,\n\n\n-         Gérer les risques (identification, analyse qualitative/quantitative, réponses,.),\n\n\n-         Assurer la gestion des avenants des commandes,\n\n\n-         Gérer les visites clients et inspecteurs,\n\n\n-         Faire un reporting client et hiérarchique sur l'avancement des contrats,\n\n\n-         Conduire un REX (SQCD),\n\n\n-      ",
-      "score": 36,
+      "dateCreation": "2026-12-08T03:31:34.105Z",
+      "description": "RESPONSABILITÉS : \n\nVous piloterez des projets industriels tous corps d'état (TCE) dans les secteurs de la pétrochimie, de la chimie et du raffinage, des études de conception jusqu'au suivi de construction. Interlocuteur privilégié du client, vous coordonnez les spécialistes et garantissez le bon déroulement technique et planning du projet.\nVos missions :\nRattaché à l'équipe projet et en interface directe avec le client et les spécialistes, vos responsabilités s'articulent autour de 3 axes majeurs :\n - Chiffrage et études de conception : estimer et chiffrer les heures d'études en avant-projets, participer aux études de conception et de détail, coordonner les interventions des différents spécialistes (IG, EIA), et participer à la définition des équipements et installations selon les règles de l'art et les spécifications.\n - Consultation et lancement de la réalisation : participer à la réalisation des dossiers de consultation de fournitures et travaux et au lancement de la phase de réalisation et de construction, préconiser des solutions techniques et lever les points bloquants.\n - Pilotage de projet et relation client : mener les réunions d'avancement, assurer le suivi technique et ",
+      "score": 37,
       "touches": [
         "chef de projet (titre)",
-        "ess",
-        "environnement"
+        "formation",
+        "ess"
       ],
       "alertes": [],
-      "age": 47,
+      "age": 1,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-10-23",
+      "vueLe": "2026-12-09",
+      "nouvelle": true
+    },
+    {
+      "id": "9373184",
+      "intitule": "BUSINESS DEVELOPPER - Logiciel - Full Remote Paris / Lyon / Aix / Marseille (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9373184",
+      "entreprise": {
+        "nom": "Achat Solutions",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9373184"
+      },
+      "exigences": [],
+      "lieu": "83 - Six-Fours-les-Plages",
+      "commune": "83129",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-01T14:37:26.906Z",
+      "description": "VOTRE RÔLE\n\nRattaché(e) à la Direction Générale, vous êtes responsable du développement commercial de SPOCK GESTION auprès des entreprises du paysage, des espaces verts et des travaux publics.\n\nVotre priorité est la conquête de nouveaux clients. Véritable commercial(e) de terrain, vous identifiez de nouvelles opportunités, construisez votre réseau et pilotez l'intégralité du cycle de vente, de la prospection jusqu'à la signature.\n\nVous disposez d'une réelle autonomie dans l'organisation de votre activité commerciale et contribuez directement à la croissance du chiffre d'affaires de l'entreprise.\n\nVos principales missions seront :\n\nDéveloppement commercial et conquête de nouveaux comptes (90 %)\n\nIdentifier et qualifier de nouvelles cibles sur le marché des entreprises du paysage, des espaces verts et des travaux publics.\n\nConstruire et mettre en oeuvre une stratégie de prospection structurée afin de générer de nouvelles opportunités commerciales.\n\nDévelopper votre réseau et multiplier les prises de contact par téléphone, en visioconférence et sur le terrain.\n\nOrganiser et réaliser régulièrement des rendez-vous physiques auprès de vos prospects afin de comprendre leurs enjeux opérati",
+      "score": 35,
+      "touches": [
+        "business developer",
+        "ess (titre)",
+        "rse (titre)",
+        "territoire"
+      ],
+      "alertes": [
+        "portefeuille clients"
+      ],
+      "age": 8,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-03",
       "nouvelle": false
     },
     {
@@ -512,7 +509,7 @@
       "alertes": [
         "variable non plafonne"
       ],
-      "age": 13,
+      "age": 15,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -551,7 +548,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 4,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -592,7 +589,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 47,
+      "age": 49,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-10-23",
@@ -637,54 +634,10 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 37,
+      "age": 39,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-02",
-      "nouvelle": false
-    },
-    {
-      "id": "8687599",
-      "intitule": "Chef de Projet - Services à l'Environnement International H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8687599",
-      "entreprise": {
-        "nom": "ORTEC SERVICES",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/8687599"
-      },
-      "exigences": [
-        "courant anglais courant"
-      ],
-      "lieu": "13 - Aix-en-Provence",
-      "commune": "13001",
-      "contrat": "CDI",
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-11-10T03:31:36.661Z",
-      "description": "RESPONSABILITÉS : \n\nVous souhaitez mettre votre expertise technique et votre sens de la gestion de projet au service de la transition environnementale ? Rejoignez-nous !\nNous recrutons un(e) Chef de Projet chargé d'accompagner le développement et la réalisation de projets stratégiques dans le domaine des services à l'environnement  :\n - Gestion des déchets :\nCréation et développement d'unités et de centres de traitement, support à l'exploitation d'installations existantes, gestion et organisation des opérations d'export de déchets.\n - Dépollution :\nTraitement de sites et sols pollués (landfarming, biopiles, désorption thermique, etc.).\n - Autres activités environnementales :\nNettoyage industriel (onshore / offshore), gestion des arrêts d'unités, actions liées à la transition énergétique (diagnostic carbone, amélioration de la performance énergétique, solutions de réduction de l'empreinte carbone...).\nAu cœur d'une activité en pleine évolution, vous interviendrez sur des missions variées mêlant gestion de projet, pilotage opérationnel & développement d'affaires.\nVos principales missions :\nPilotage des projets\n - Définition des solutions techniques et des moyens nécessaires.\n - Élabo",
-      "score": 32,
-      "touches": [
-        "chef de projet (titre)",
-        "formation",
-        "ess",
-        "environnement (titre)"
-      ],
-      "alertes": [
-        "10 ans d'experience",
-        "portefeuille clients"
-      ],
-      "age": 27,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-11-11",
       "nouvelle": false
     },
     {
@@ -720,7 +673,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 88,
+      "age": 90,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-09-11",
@@ -758,7 +711,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 4,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
