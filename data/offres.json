@@ -1,6 +1,6 @@
 {
-  "misAJour": "2026-12-11T22:59:42.634Z",
-  "total": 18,
+  "misAJour": "2026-12-15T00:52:46.692Z",
+  "total": 17,
   "offres": [
     {
       "id": "216VPJR",
@@ -38,7 +38,7 @@
         "association"
       ],
       "alertes": [],
-      "age": 17,
+      "age": 20,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -77,7 +77,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 10,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -118,7 +118,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 3,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
@@ -156,7 +156,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 10,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -194,7 +194,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 16,
+      "age": 19,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -234,49 +234,10 @@
         "rse"
       ],
       "alertes": [],
-      "age": 2,
+      "age": 5,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
-      "nouvelle": false
-    },
-    {
-      "id": "215PGDP",
-      "intitule": "Chef de Projet Nouvelle Usine H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215PGDP",
-      "entreprise": {
-        "nom": "EUROS",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": "EUROS - X Diana NIRISSIAN",
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": "https://www.lindustrie-recrute.fr/candidat/offre/826601?utm_source=NQ==",
-        "urlPostulation": "https://www.lindustrie-recrute.fr/candidat/offre/826601?utm_source=NQ=="
-      },
-      "exigences": [],
-      "lieu": "13 - Ciotat",
-      "commune": "13028",
-      "contrat": "CDI",
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-10-23T01:03:11.520Z",
-      "description": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR\n\nMISSION :\n\n\nPiloter la conception, la construction et la mise en service de la nouvelle usine, dans le respect du planning, du budget et des exigences réglementaires et qualité, en assurant l'interface avec l'architecte, la maîtrise d'œuvre (MOE) et l'ensemble des parties prenantes internes et externes.\n\n\n1.Missions principales\n\n\n- Pilotage du planning global du projet - élaboration, suivi et mise à jour du planning directeur (études, autorisations, travaux, réception), coordination des jalons avec l'ensemble des intervenants. Le planning intègre l'ensemble du chantier : bâtiment, équipements et investissements machines, qualification/validation et organisation.\n\n\n-Recueil des besoins métiers et co-construction de l'organisation physique - animation de réunions avec l'ensemble des responsables de service (production, qualité, logistique, maintenance, HSE, R&D, industrialisation, IT) pour recueillir leurs contraintes, leurs volumes cibles et leur vision, et traduire ces éléments dans les scénarios d'implantation, de flux et de dimensionnement soumis à la direction et à l'architecte.\n\n\n-Relation avec l'archi",
-      "score": 40,
-      "touches": [
-        "chef de projet (titre)",
-        "formation",
-        "ess",
-        "environnement"
-      ],
-      "alertes": [],
-      "age": 49,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-10-23",
       "nouvelle": false
     },
     {
@@ -312,7 +273,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 20,
+      "age": 23,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-23",
@@ -352,7 +313,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 143,
+      "age": 146,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-08-19",
@@ -390,7 +351,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 3,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
@@ -431,7 +392,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 10,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -470,7 +431,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 8,
+      "age": 11,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
@@ -509,7 +470,7 @@
       "alertes": [
         "variable non plafonne"
       ],
-      "age": 17,
+      "age": 20,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -554,7 +515,7 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 41,
+      "age": 44,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-02",
@@ -597,11 +558,11 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 0,
+      "age": 3,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-11",
-      "nouvelle": true
+      "nouvelle": false
     },
     {
       "id": "217FBFH",
@@ -636,7 +597,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 8,
+      "age": 12,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -674,11 +635,11 @@
         "ess"
       ],
       "alertes": [],
-      "age": 1,
+      "age": 4,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-11",
-      "nouvelle": true
+      "nouvelle": false
     },
     {
       "id": "217FXKG",
@@ -712,7 +673,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 8,
+      "age": 11,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
