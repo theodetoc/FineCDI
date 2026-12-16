@@ -1,6 +1,6 @@
 {
-  "misAJour": "2026-12-15T00:52:46.692Z",
-  "total": 17,
+  "misAJour": "2026-12-16T16:49:17.882Z",
+  "total": 18,
   "offres": [
     {
       "id": "216VPJR",
@@ -38,7 +38,7 @@
         "association"
       ],
       "alertes": [],
-      "age": 20,
+      "age": 21,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -77,18 +77,18 @@
         "rse"
       ],
       "alertes": [],
-      "age": 13,
+      "age": 15,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
       "nouvelle": false
     },
     {
-      "id": "9569448",
-      "intitule": "Chef de projets travaux neufs H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9569448",
+      "id": "9795452",
+      "intitule": "Business Developer (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9795452",
       "entreprise": {
-        "nom": "ORTEC INDUSTRIE",
+        "nom": "Media-Start",
         "url": null,
         "trancheEffectif": null,
         "siret": null
@@ -98,31 +98,30 @@
         "courriel": null,
         "telephone": null,
         "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9569448"
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9795452"
       },
-      "exigences": [
-        "Bac+5 exigé"
-      ],
+      "exigences": [],
       "lieu": "13 - Aix-en-Provence",
       "commune": "13001",
       "contrat": "CDI",
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-12-08T03:31:46.660Z",
-      "description": "RESPONSABILITÉS : \n\nParticipez à la transformation industrielle au service de l'économie circulaire Dans le cadre de notre développement, nous recherchons un Chef de Projet Travaux Neufs H/F pour piloter des projets d'investissement stratégiques sur nos installations de traitement et de valorisation des déchets.\nBasé au siège du Groupe ORTEC (Aix-Les-Milles, 13), véritable chef d'orchestre, vous assurez la coordination stratégique de l'ensemble des acteurs du projet. Vous êtes garant de la sécurité, la qualité des réalisations, le respect des délais et la maîtrise des budgets\nVous prenez en charge la gestion complète de projets de travaux neufs, depuis l'identification du besoin jusqu'à la réception des ouvrages et la mise en service des équipements. Vous êtes rattaché au directeur de Projet Travaux.\nVos missions ?  - Identifier et analyser les besoins techniques avec les équipes d'exploitation, de maintenance, de production et les directions de sites.\n - Définir les solutions techniques les plus adaptées et rédiger les cahiers des charges.\n - Piloter les consultations fournisseurs et sélectionner les entreprises partenaires.\n - Concevoir l'intégration de nouveaux équipements indus",
-      "score": 47,
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-15T07:07:51.357Z",
+      "description": "En tant que Business Developer, votre mission principale sera d'identifier et prospecter de nouveaux clients par téléphone afin de leur proposer nos solutions de communication : Articles sponsorisés, émissions webTV sponsorisées, sponsoring TV.\n\nVous évoluerez selon un double flux de prospection :\n\n- 50% de RDV qualifiés fournis par notre équipe Leadgen : présente au sein de l'agence, elle vous alimente en rendez-vous qualifiés afin de vous permettre de vous concentrer sur la vente et la conversion.\n- 50% de prospection en autonomie (\"chasse\") : le reste du temps, vous devrez activement identifier et générer vos propres opportunités. Un profil chasseur est donc un plus pour ce poste.\n\nVotre quotidien consistera à :\n\n- Traiter et convertir les RDV qualifiés transmis par l'équipe Leadgen.\n- Effectuer une veille active sur le marché pour identifier de nouveaux prospects\n- Trouver les coordonnées de vos cibles et les contacter par téléphone pour développer votre portefeuille clients.\n- Concevoir et envoyer des campagnes d'e-mails automatisées pour générer et relancer vos prospects.\n- Mettre à jour et gérer rigoureusement le CRM (HubSpot) avec les informations recueillies, et suivre l'e",
+      "score": 45,
       "touches": [
-        "chef de projet (titre)",
+        "business developer (titre)",
         "formation",
-        "ess",
-        "environnement"
+        "ess (titre)"
       ],
-      "alertes": [],
-      "age": 6,
+      "alertes": [
+        "portefeuille clients"
+      ],
+      "age": 1,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-12-09",
-      "nouvelle": false
+      "vueLe": "2026-12-16",
+      "nouvelle": true
     },
     {
       "id": "217CDJZ",
@@ -156,7 +155,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 13,
+      "age": 15,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -194,10 +193,51 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 19,
+      "age": 21,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
+      "nouvelle": false
+    },
+    {
+      "id": "9569448",
+      "intitule": "Chef de projets travaux neufs H/F",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9569448",
+      "entreprise": {
+        "nom": "ORTEC INDUSTRIE",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9569448"
+      },
+      "exigences": [
+        "Bac+5 exigé"
+      ],
+      "lieu": "13 - Aix-en-Provence",
+      "commune": "13001",
+      "contrat": "CDI",
+      "romeCode": "M1402",
+      "romeLibelle": "Responsable en organisation en entreprise",
+      "dateCreation": "2026-12-08T03:31:46.660Z",
+      "description": "RESPONSABILITÉS : \n\nParticipez à la transformation industrielle au service de l'économie circulaire Dans le cadre de notre développement, nous recherchons un Chef de Projet Travaux Neufs H/F pour piloter des projets d'investissement stratégiques sur nos installations de traitement et de valorisation des déchets.\nBasé au siège du Groupe ORTEC (Aix-Les-Milles, 13), véritable chef d'orchestre, vous assurez la coordination stratégique de l'ensemble des acteurs du projet. Vous êtes garant de la sécurité, la qualité des réalisations, le respect des délais et la maîtrise des budgets\nVous prenez en charge la gestion complète de projets de travaux neufs, depuis l'identification du besoin jusqu'à la réception des ouvrages et la mise en service des équipements. Vous êtes rattaché au directeur de Projet Travaux.\nVos missions ?  - Identifier et analyser les besoins techniques avec les équipes d'exploitation, de maintenance, de production et les directions de sites.\n - Définir les solutions techniques les plus adaptées et rédiger les cahiers des charges.\n - Piloter les consultations fournisseurs et sélectionner les entreprises partenaires.\n - Concevoir l'intégration de nouveaux équipements indus",
+      "score": 43,
+      "touches": [
+        "chef de projet (titre)",
+        "formation",
+        "ess",
+        "environnement"
+      ],
+      "alertes": [],
+      "age": 8,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-09",
       "nouvelle": false
     },
     {
@@ -234,7 +274,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 5,
+      "age": 7,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
@@ -273,7 +313,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 23,
+      "age": 25,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-23",
@@ -313,48 +353,10 @@
         "rse"
       ],
       "alertes": [],
-      "age": 146,
+      "age": 148,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-08-19",
-      "nouvelle": false
-    },
-    {
-      "id": "9569147",
-      "intitule": "Chef de Projet Industriel TCE (Pétrochimie / Chimie / Raffinage) (H/F)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9569147",
-      "entreprise": {
-        "nom": "Astridsen AZUR",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9569147"
-      },
-      "exigences": [],
-      "lieu": "13 - Berre-l'Étang",
-      "commune": "13014",
-      "contrat": "CDI",
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-12-08T03:31:34.105Z",
-      "description": "RESPONSABILITÉS : \n\nVous piloterez des projets industriels tous corps d'état (TCE) dans les secteurs de la pétrochimie, de la chimie et du raffinage, des études de conception jusqu'au suivi de construction. Interlocuteur privilégié du client, vous coordonnez les spécialistes et garantissez le bon déroulement technique et planning du projet.\nVos missions :\nRattaché à l'équipe projet et en interface directe avec le client et les spécialistes, vos responsabilités s'articulent autour de 3 axes majeurs :\n - Chiffrage et études de conception : estimer et chiffrer les heures d'études en avant-projets, participer aux études de conception et de détail, coordonner les interventions des différents spécialistes (IG, EIA), et participer à la définition des équipements et installations selon les règles de l'art et les spécifications.\n - Consultation et lancement de la réalisation : participer à la réalisation des dossiers de consultation de fournitures et travaux et au lancement de la phase de réalisation et de construction, préconiser des solutions techniques et lever les points bloquants.\n - Pilotage de projet et relation client : mener les réunions d'avancement, assurer le suivi technique et ",
-      "score": 37,
-      "touches": [
-        "chef de projet (titre)",
-        "formation",
-        "ess"
-      ],
-      "alertes": [],
-      "age": 6,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-12-09",
       "nouvelle": false
     },
     {
@@ -392,7 +394,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 13,
+      "age": 15,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -431,7 +433,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 11,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
@@ -470,7 +472,7 @@
       "alertes": [
         "variable non plafonne"
       ],
-      "age": 20,
+      "age": 22,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -515,10 +517,48 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 44,
+      "age": 46,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-02",
+      "nouvelle": false
+    },
+    {
+      "id": "9569147",
+      "intitule": "Chef de Projet Industriel TCE (Pétrochimie / Chimie / Raffinage) (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9569147",
+      "entreprise": {
+        "nom": "Astridsen AZUR",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9569147"
+      },
+      "exigences": [],
+      "lieu": "13 - Berre-l'Étang",
+      "commune": "13014",
+      "contrat": "CDI",
+      "romeCode": "M1402",
+      "romeLibelle": "Responsable en organisation en entreprise",
+      "dateCreation": "2026-12-08T03:31:34.105Z",
+      "description": "RESPONSABILITÉS : \n\nVous piloterez des projets industriels tous corps d'état (TCE) dans les secteurs de la pétrochimie, de la chimie et du raffinage, des études de conception jusqu'au suivi de construction. Interlocuteur privilégié du client, vous coordonnez les spécialistes et garantissez le bon déroulement technique et planning du projet.\nVos missions :\nRattaché à l'équipe projet et en interface directe avec le client et les spécialistes, vos responsabilités s'articulent autour de 3 axes majeurs :\n - Chiffrage et études de conception : estimer et chiffrer les heures d'études en avant-projets, participer aux études de conception et de détail, coordonner les interventions des différents spécialistes (IG, EIA), et participer à la définition des équipements et installations selon les règles de l'art et les spécifications.\n - Consultation et lancement de la réalisation : participer à la réalisation des dossiers de consultation de fournitures et travaux et au lancement de la phase de réalisation et de construction, préconiser des solutions techniques et lever les points bloquants.\n - Pilotage de projet et relation client : mener les réunions d'avancement, assurer le suivi technique et ",
+      "score": 33,
+      "touches": [
+        "chef de projet (titre)",
+        "formation",
+        "ess"
+      ],
+      "alertes": [],
+      "age": 8,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-09",
       "nouvelle": false
     },
     {
@@ -558,7 +598,7 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 3,
+      "age": 4,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-11",
@@ -597,7 +637,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 12,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -635,7 +675,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 4,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-11",
@@ -673,7 +713,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 11,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
