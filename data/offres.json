@@ -1,6 +1,6 @@
 {
-  "misAJour": "2026-12-18T12:09:51.920Z",
-  "total": 18,
+  "misAJour": "2026-12-21T14:31:02.902Z",
+  "total": 17,
   "offres": [
     {
       "id": "216VPJR",
@@ -38,7 +38,7 @@
         "association"
       ],
       "alertes": [],
-      "age": 23,
+      "age": 26,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -77,7 +77,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 16,
+      "age": 20,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -117,7 +117,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 3,
+      "age": 6,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-16",
@@ -155,7 +155,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 16,
+      "age": 20,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -193,7 +193,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 23,
+      "age": 26,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -234,49 +234,10 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 10,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
-      "nouvelle": false
-    },
-    {
-      "id": "9039025",
-      "intitule": "Formateur coordinateur sur logiciel de paye H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9039025",
-      "entreprise": {
-        "nom": "ISAGRI",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9039025"
-      },
-      "exigences": [],
-      "lieu": "13 - Marseille 1er Arrondissement",
-      "commune": "13201",
-      "contrat": "CDI",
-      "romeCode": "K2111",
-      "romeLibelle": "Formateur / Formatrice",
-      "dateCreation": "2026-11-21T03:31:27.223Z",
-      "description": "RESPONSABILITÉS : \n\nDirectement rattaché au Responsable Pédagogique, vous accompagnez nos clients dans la prise en main et l'utilisation de nos solutions. Véritable représentant d'ISAGRI, vous contribuez à la satisfaction et à la fidélisation de nos clients grâce à la qualité de vos formations.\n\nÀ ce titre, vous serez amené à :\n1- Contribuer activement à la satisfaction et à la fidélisation de nos clients : \n - Assurer des formations de qualité dans un premier temps sur le logiciel de paye puis de manière plus élargie au fur et à mesure de la montée en compétence : préparation, analyse des besoins du client, paramétrages et formations (en présentiel et à distance),\n - Détecter des projets complémentaires chez vos clients selon leurs besoins et les accompagner dans les démarches.\n - Maîtriser les stratégies de l'entreprise en lien avec la satisfaction et la fidélisation de nos clients.\n\n2- Animer et accompagner notre réseau partenaire (correspondants terrain): \n - Veiller à la qualité des formations délivrées aux clients.\n - Organiser la montée en compétence de notre réseau de correspondant.\n - Animer des réunions de capitalisation et de partage d'expertise métier.\n - Réaliser des é",
-      "score": 38,
-      "touches": [
-        "coordinateur (titre)",
-        "pedagogi",
-        "formation",
-        "ess"
-      ],
-      "alertes": [],
-      "age": 27,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-11-23",
       "nouvelle": false
     },
     {
@@ -313,7 +274,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 8,
+      "age": 11,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
@@ -353,7 +314,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 150,
+      "age": 153,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-08-19",
@@ -394,7 +355,7 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 16,
+      "age": 19,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -433,7 +394,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 14,
+      "age": 17,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
@@ -472,7 +433,7 @@
       "alertes": [
         "variable non plafonne"
       ],
-      "age": 24,
+      "age": 27,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -517,7 +478,7 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 48,
+      "age": 51,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-02",
@@ -555,53 +516,10 @@
         "ess"
       ],
       "alertes": [],
-      "age": 10,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
-      "nouvelle": false
-    },
-    {
-      "id": "9709325",
-      "intitule": "Chef de Projet H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9709325",
-      "entreprise": {
-        "nom": "Entreprise non nommée",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9709325"
-      },
-      "exigences": [
-        "Bac+5 exigé"
-      ],
-      "lieu": "13 - Aubagne",
-      "commune": "13005",
-      "contrat": "CDI",
-      "romeCode": "M1402",
-      "romeLibelle": "Responsable en organisation en entreprise",
-      "dateCreation": "2026-12-11T22:17:42.231Z",
-      "description": " Antea Group est une société internationale d'ingénierie et de conseil en environnement. Avec plus de 3400 collaborateurs à travers le monde, nous travaillons auprès de clients variés : industriels, sociétés de services, institutionnels et collectivités locales.\n\n En France, Antea Group est l'un des acteurs majeurs de l'ingénierie environnementale. Grâce à des équipes pluridisciplinaires d'experts et de consultants qualifiés, nous proposons des solutions globales et durables dans les domaines de l'eau, de l'environnement, des infrastructures, de l'acquisition et de la gestion des données environnementales. Fortes de nos 1100 collaborateurs, nos équipes interviennent en France - métropole et outre-mer - ainsi qu'à l'international.\nRejoindre Antea Group c'est l'opportunité de construire une carrière qui vous ressemble. Nos managers ont à cœur de vous accompagner dans votre parcours professionnel, la formation étant au centre de notre politique de ressources humaines. Valoriser votre savoir-faire, développer vos compétences et vous appuyer dans vos nouveaux projets sont les défis que nous relèverons ensemble. Être membre d'Antea Group c'est agir pour un futur durable au sein d'une ent",
-      "score": 32,
-      "touches": [
-        "chef de projet (titre)",
-        "formation",
-        "ess",
-        "environnement"
-      ],
-      "alertes": [
-        "10 ans d'experience"
-      ],
-      "age": 6,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-12-11",
       "nouvelle": false
     },
     {
@@ -637,18 +555,18 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 15,
+      "age": 18,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
       "nouvelle": false
     },
     {
-      "id": "217MVBL",
-      "intitule": "Sales Development Representative F/H (H/F)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MVBL",
+      "id": "9709325",
+      "intitule": "Chef de Projet H/F",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9709325",
       "entreprise": {
-        "nom": "PERIPLEA",
+        "nom": "Entreprise non nommée",
         "url": null,
         "trancheEffectif": null,
         "siret": null
@@ -658,24 +576,29 @@
         "courriel": null,
         "telephone": null,
         "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/217MVBL"
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9709325"
       },
-      "exigences": [],
-      "lieu": "13 - Aix-en-Provence",
-      "commune": "13001",
-      "contrat": "CDI",
-      "romeCode": "M1707",
-      "romeLibelle": "Responsable du développement commercial",
-      "dateCreation": "2026-12-10T15:55:14.744Z",
-      "description": "L'entreprise\n\nPeriplea est un groupe international de mobilité regroupant plusieurs marques (MIA, MeetYourSchool, Visa J-1, Visa UK, Work'nTravel,). Nous accompagnons chaque année des centaines d'étudiants et d'établissements dans leurs projets de mobilité et d'admission à l'international.\n\nMeetYourSchool connecte les écoles et établissements d'enseignement supérieur avec leurs futurs étudiants. Pour accélérer notre développement commercial, nous recrutons notre premier(ère) Sales Development Representative.\n\nLe poste\n\nVous prenez en charge le haut du tunnel commercial : prospection, qualification, prise de rendez-vous. Votre mission : alimenter le pipeline en rendez-vous qualifiés pour que le CEO et les Business Developers puissent se concentrer sur la découverte et le closing.\n\nVos missions au quotidien\n\nProspecter les écoles privées du supérieur, grandes écoles, CFA et groupes d'établissements par e-mail, LinkedIn et téléphone\nConstruire et exécuter des séquences multicanales dans HubSpot\nIdentifier le bon interlocuteur et personnaliser votre approche\nQualifier chaque contact (besoin, périmètre, décisionnaire, échéance) et transformer les opportunités en rendez-vous\nDécrocher de",
-      "score": 27,
-      "touches": [
-        "business developer",
-        "formation",
-        "ess"
+      "exigences": [
+        "Bac+5 exigé"
       ],
-      "alertes": [],
-      "age": 7,
+      "lieu": "13 - Aubagne",
+      "commune": "13005",
+      "contrat": "CDI",
+      "romeCode": "M1402",
+      "romeLibelle": "Responsable en organisation en entreprise",
+      "dateCreation": "2026-12-11T22:17:42.231Z",
+      "description": " Antea Group est une société internationale d'ingénierie et de conseil en environnement. Avec plus de 3400 collaborateurs à travers le monde, nous travaillons auprès de clients variés : industriels, sociétés de services, institutionnels et collectivités locales.\n\n En France, Antea Group est l'un des acteurs majeurs de l'ingénierie environnementale. Grâce à des équipes pluridisciplinaires d'experts et de consultants qualifiés, nous proposons des solutions globales et durables dans les domaines de l'eau, de l'environnement, des infrastructures, de l'acquisition et de la gestion des données environnementales. Fortes de nos 1100 collaborateurs, nos équipes interviennent en France - métropole et outre-mer - ainsi qu'à l'international.\nRejoindre Antea Group c'est l'opportunité de construire une carrière qui vous ressemble. Nos managers ont à cœur de vous accompagner dans votre parcours professionnel, la formation étant au centre de notre politique de ressources humaines. Valoriser votre savoir-faire, développer vos compétences et vous appuyer dans vos nouveaux projets sont les défis que nous relèverons ensemble. Être membre d'Antea Group c'est agir pour un futur durable au sein d'une ent",
+      "score": 28,
+      "touches": [
+        "chef de projet (titre)",
+        "formation",
+        "ess",
+        "environnement"
+      ],
+      "alertes": [
+        "10 ans d'experience"
+      ],
+      "age": 9,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-11",
@@ -713,10 +636,48 @@
         "ess"
       ],
       "alertes": [],
-      "age": 14,
+      "age": 17,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
+      "nouvelle": false
+    },
+    {
+      "id": "217MVBL",
+      "intitule": "Sales Development Representative F/H (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MVBL",
+      "entreprise": {
+        "nom": "PERIPLEA",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/217MVBL"
+      },
+      "exigences": [],
+      "lieu": "13 - Aix-en-Provence",
+      "commune": "13001",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-10T15:55:14.744Z",
+      "description": "L'entreprise\n\nPeriplea est un groupe international de mobilité regroupant plusieurs marques (MIA, MeetYourSchool, Visa J-1, Visa UK, Work'nTravel,). Nous accompagnons chaque année des centaines d'étudiants et d'établissements dans leurs projets de mobilité et d'admission à l'international.\n\nMeetYourSchool connecte les écoles et établissements d'enseignement supérieur avec leurs futurs étudiants. Pour accélérer notre développement commercial, nous recrutons notre premier(ère) Sales Development Representative.\n\nLe poste\n\nVous prenez en charge le haut du tunnel commercial : prospection, qualification, prise de rendez-vous. Votre mission : alimenter le pipeline en rendez-vous qualifiés pour que le CEO et les Business Developers puissent se concentrer sur la découverte et le closing.\n\nVos missions au quotidien\n\nProspecter les écoles privées du supérieur, grandes écoles, CFA et groupes d'établissements par e-mail, LinkedIn et téléphone\nConstruire et exécuter des séquences multicanales dans HubSpot\nIdentifier le bon interlocuteur et personnaliser votre approche\nQualifier chaque contact (besoin, périmètre, décisionnaire, échéance) et transformer les opportunités en rendez-vous\nDécrocher de",
+      "score": 23,
+      "touches": [
+        "business developer",
+        "formation",
+        "ess"
+      ],
+      "alertes": [],
+      "age": 10,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-11",
       "nouvelle": false
     }
   ]
