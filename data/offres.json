@@ -1,6 +1,6 @@
 {
-  "misAJour": "2026-12-23T13:16:35.236Z",
-  "total": 16,
+  "misAJour": "2026-12-25T13:15:43.535Z",
+  "total": 17,
   "offres": [
     {
       "id": "217XKTV",
@@ -36,10 +36,94 @@
         "rse"
       ],
       "alertes": [],
-      "age": 1,
+      "age": 3,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-23",
+      "nouvelle": false
+    },
+    {
+      "id": "216VPJR",
+      "intitule": "Chargé de missions partenariats (H/F)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VPJR",
+      "entreprise": {
+        "nom": "Entreprise non nommée",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/216VPJR"
+      },
+      "exigences": [
+        "Bac+5 exigé"
+      ],
+      "lieu": "13 - MARSEILLE 02",
+      "commune": "13202",
+      "contrat": "CDI",
+      "romeCode": "K1802",
+      "romeLibelle": "Chargé / Chargée de développement économique et local",
+      "dateCreation": "2026-11-24T17:25:24.301Z",
+      "description": "Transitions Pro PACA (ex Fongecif PACA) est une association Loi 1901 qui bénéficie d'un agrément du Ministère du Travail notamment pour gérer avec performance le dispositif « Projet de Transition Professionnelle (PTP) », issu de la loi du 5 Septembre 2018 pour la liberté de choisir son avenir professionnel.\nSous certaines conditions, les salariés bénéficient d'un droit à congé pour changer de métier, et peuvent obtenir la prise en charge par Transitions Pro du coût de leur formation et du maintien de leur rémunération.\n\nMobilisée pour accompagner les salariés dans la réussite de leur projet de reconversion, Transitions Pro PACA recherche un/une chargé(e) de missions partenariats.\n\nPrincipales missions :\n- Prospecter, échanger et aller à la rencontre notamment de nouveaux partenaires pour concourir à développer la demande (PTP, PUR, etc.) en lien avec nos priorités, et contribuer à faire rayonner la structure ;\n- Négocier la mise en place de conventions, notamment financières, et assurer leur opérationnalisation, pilotage et suivi ;\n- Maîtriser l'animation de réunions, d'ateliers, de webinaires, la prise de parole en public, mais aussi l'animation d'un réseau de partenaires, et la c",
+      "score": 57,
+      "touches": [
+        "charge de mission (titre)",
+        "chargee de mission",
+        "formation",
+        "ess",
+        "association"
+      ],
+      "alertes": [],
+      "age": 30,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-25",
+      "nouvelle": true
+    },
+    {
+      "id": "0044529",
+      "intitule": "Business Developer H/F",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/0044529",
+      "entreprise": {
+        "nom": "Media-Start",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/0044529"
+      },
+      "exigences": [],
+      "lieu": "13 - Marseille 8e Arrondissement",
+      "commune": "13208",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-24T08:47:57.108Z",
+      "description": "Ton rôle sera de développer un portefeuille d'annonceurs en direct, de la prospection jusqu'à la signature, puis de les accompagner dans la durée.\n\nC'est un poste résolument orienté chasse commerciale, avec de l'autonomie et un cycle de vente complet.\n\nAu quotidien, tu seras amené(e) à :\n\n- Identifier et prospecter de nouveaux annonceurs B2B.\n- Échanger avec des dirigeants et responsables marketing pour comprendre leurs enjeux de communication.\n- Construire et présenter des propositions commerciales adaptées à leurs besoins.\n- Négocier et conclure de nouveaux contrats.\n- Assurer le suivi des campagnes et développer la relation client.\n- Fidéliser ton portefeuille et identifier de nouvelles opportunités commerciales.\n- Suivre ton activité et tes performances dans notre CRM.\n\nL'objectif est simple : développer ton portefeuille, signer de nouveaux clients et contribuer directement à la croissance de Media Start TV.\n\nProfil recherché:\n\nTon rôle sera de développer un portefeuille d'annonceurs en direct, de la prospection jusqu'à la signature, puis de les accompagner dans la durée.\n\nC'est un poste résolument orienté chasse commerciale, avec de l'autonomie et un cycle de vente complet.\n\nA",
+      "score": 55,
+      "touches": [
+        "business developer (titre)",
+        "formation",
+        "ess (titre)",
+        "environnement",
+        "rse"
+      ],
+      "alertes": [
+        "portefeuille clients"
+      ],
+      "age": 1,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-25",
       "nouvelle": true
     },
     {
@@ -75,7 +159,7 @@
         "rse"
       ],
       "alertes": [],
-      "age": 21,
+      "age": 23,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -113,7 +197,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 21,
+      "age": 23,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -151,7 +235,7 @@
         "ess (titre)"
       ],
       "alertes": [],
-      "age": 28,
+      "age": 30,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-25",
@@ -192,7 +276,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 15,
+      "age": 17,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
@@ -232,11 +316,50 @@
       "alertes": [
         "portefeuille clients"
       ],
-      "age": 8,
+      "age": 10,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-16",
       "nouvelle": false
+    },
+    {
+      "id": "0044098",
+      "intitule": "Business Developer H/F",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/0044098",
+      "entreprise": {
+        "nom": "ISIS SANTE",
+        "url": null,
+        "trancheEffectif": null,
+        "siret": null
+      },
+      "contact": {
+        "nom": null,
+        "courriel": null,
+        "telephone": null,
+        "coordonnees": null,
+        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/0044098"
+      },
+      "exigences": [],
+      "lieu": "13 - Aubagne",
+      "commune": "13005",
+      "contrat": "CDI",
+      "romeCode": "M1707",
+      "romeLibelle": "Responsable du développement commercial",
+      "dateCreation": "2026-12-24T08:47:32.146Z",
+      "description": "Vous êtes motivé par la vente, aimez les défis et souhaitez faire partie d'une équipe dynamique, ce poste est fait pour vous !\n\nVotre mission (si vous l'acceptez )\n\n-     Vendre par téléphone\n\n-     Fidéliser les clients avec un suivi précis des appels : prise de rendez-vous\n\n-     Analyser rapidement le profil client pour un conseil-vente optimal\n\n-     Qualification de la base clients\n\n-     Prospecter pour développer des régions\n\nVotre profil idéal :\n\n-     Aisance téléphonique naturelle et goût du défi\n\n-     Motivé(e) par une rémunération variable non plafonnée\n\n-     Organisé(e), curieux(se) et déterminé(e)\n\n-     Capacité d'écoute et force de proposition\n\nCe que nous vous proposons :\n\n-     Rémunération motivante fixe + commissions + primes\n\n-     Des challenges commerciaux réguliers\n\n-     Des outils\n\n-     Carte repas (Swile) jusqu'à 25€ par jour\n\n-     Mutuelle individuelle\n\n-     Horaires fixes en journée du Lundi au vendredi\n\n-     Repos le week-end\n\n-     Poste en présentiel à Aubagne\n\nEnvie de tenter l'aventure avec nous ?\n\n Postulez dès maintenant et intégrez une équipe où vos talents sont reconnus et appréciés !\n\nNotre société est engagée dans la promotion de la div",
+      "score": 39,
+      "touches": [
+        "business developer (titre)",
+        "ess (titre)"
+      ],
+      "alertes": [
+        "variable non plafonne"
+      ],
+      "age": 1,
+      "canal": "linkedin",
+      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
+      "vueLe": "2026-12-25",
+      "nouvelle": true
     },
     {
       "id": "217LTXK",
@@ -272,51 +395,10 @@
         "rse"
       ],
       "alertes": [],
-      "age": 13,
+      "age": 15,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
-      "nouvelle": false
-    },
-    {
-      "id": "9373184",
-      "intitule": "BUSINESS DEVELOPPER - Logiciel - Full Remote Paris / Lyon / Aix / Marseille (H/F)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9373184",
-      "entreprise": {
-        "nom": "Achat Solutions",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9373184"
-      },
-      "exigences": [],
-      "lieu": "83 - Six-Fours-les-Plages",
-      "commune": "83129",
-      "contrat": "CDI",
-      "romeCode": "M1707",
-      "romeLibelle": "Responsable du développement commercial",
-      "dateCreation": "2026-12-01T14:37:26.906Z",
-      "description": "VOTRE RÔLE\n\nRattaché(e) à la Direction Générale, vous êtes responsable du développement commercial de SPOCK GESTION auprès des entreprises du paysage, des espaces verts et des travaux publics.\n\nVotre priorité est la conquête de nouveaux clients. Véritable commercial(e) de terrain, vous identifiez de nouvelles opportunités, construisez votre réseau et pilotez l'intégralité du cycle de vente, de la prospection jusqu'à la signature.\n\nVous disposez d'une réelle autonomie dans l'organisation de votre activité commerciale et contribuez directement à la croissance du chiffre d'affaires de l'entreprise.\n\nVos principales missions seront :\n\nDéveloppement commercial et conquête de nouveaux comptes (90 %)\n\nIdentifier et qualifier de nouvelles cibles sur le marché des entreprises du paysage, des espaces verts et des travaux publics.\n\nConstruire et mettre en oeuvre une stratégie de prospection structurée afin de générer de nouvelles opportunités commerciales.\n\nDévelopper votre réseau et multiplier les prises de contact par téléphone, en visioconférence et sur le terrain.\n\nOrganiser et réaliser régulièrement des rendez-vous physiques auprès de vos prospects afin de comprendre leurs enjeux opérati",
-      "score": 35,
-      "touches": [
-        "business developer",
-        "ess (titre)",
-        "rse (titre)",
-        "territoire"
-      ],
-      "alertes": [
-        "portefeuille clients"
-      ],
-      "age": 21,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-12-03",
       "nouvelle": false
     },
     {
@@ -352,49 +434,10 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 19,
+      "age": 21,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
-      "nouvelle": false
-    },
-    {
-      "id": "9116590",
-      "intitule": "Business Developer H/F",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9116590",
-      "entreprise": {
-        "nom": "ISIS SANTE",
-        "url": null,
-        "trancheEffectif": null,
-        "siret": null
-      },
-      "contact": {
-        "nom": null,
-        "courriel": null,
-        "telephone": null,
-        "coordonnees": null,
-        "urlPostulation": "https://candidat.francetravail.fr/offres/recherche/detail/9116590"
-      },
-      "exigences": [],
-      "lieu": "13 - Aubagne",
-      "commune": "13005",
-      "contrat": "CDI",
-      "romeCode": "M1707",
-      "romeLibelle": "Responsable du développement commercial",
-      "dateCreation": "2026-11-24T07:19:35.958Z",
-      "description": "Vous êtes motivé par la vente, aimez les défis et souhaitez faire partie d'une équipe dynamique, ce poste est fait pour vous !\nVotre mission (si vous l'acceptez )\n-     Vendre par téléphone\n-     Fidéliser les clients avec un suivi précis des appels : prise de rendez-vous\n-     Analyser rapidement le profil client pour un conseil-vente optimal\n-     Qualification de la base clients\n-     Prospecter pour développer des régions\nVotre profil idéal :\n-     Aisance téléphonique naturelle et goût du défi\n-     Motivé(e) par une rémunération variable non plafonnée\n-     Organisé(e), curieux(se) et déterminé(e)\n-     Capacité d'écoute et force de proposition\nCe que nous vous proposons :\n-     Rémunération motivante fixe + commissions + primes\n-     Des challenges commerciaux réguliers\n-     Des outils\n-     Carte repas (Swile) jusqu'à 25€ par jour\n-     Mutuelle individuelle\n-     Horaires fixes en journée du Lundi au vendredi\n-     Repos le week-end\n-     Poste en présentiel à Aubagne\nEnvie de tenter l'aventure avec nous ?\n Postulez dès maintenant et intégrez une équipe où vos talents sont reconnus et appréciés !\nNotre société est engagée dans la promotion de la diversité et de l'inclusio",
-      "score": 35,
-      "touches": [
-        "business developer (titre)",
-        "ess (titre)"
-      ],
-      "alertes": [
-        "variable non plafonne"
-      ],
-      "age": 29,
-      "canal": "linkedin",
-      "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
-      "vueLe": "2026-11-25",
       "nouvelle": false
     },
     {
@@ -436,7 +479,7 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 53,
+      "age": 55,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-11-02",
@@ -474,7 +517,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 15,
+      "age": 17,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-09",
@@ -513,7 +556,7 @@
         "environnement"
       ],
       "alertes": [],
-      "age": 20,
+      "age": 22,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-03",
@@ -556,7 +599,7 @@
       "alertes": [
         "10 ans d'experience"
       ],
-      "age": 11,
+      "age": 13,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-11",
@@ -594,7 +637,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 19,
+      "age": 21,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-04",
@@ -632,7 +675,7 @@
         "ess"
       ],
       "alertes": [],
-      "age": 12,
+      "age": 14,
       "canal": "linkedin",
       "conseil": "Effectif inconnu : repérer une personne avant tout appel.",
       "vueLe": "2026-12-11",
